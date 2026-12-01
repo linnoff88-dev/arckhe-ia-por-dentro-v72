@@ -1,6 +1,6 @@
 /* ia-por-dentro-v72: simulações próprias do curso (simpacote, simtokens, simproximo). Usa os tokens de v71/v72. */
-.simpacote,.simtokens,.simproximo{--c0:#38bdf8;--c1:#a78bfa;--c2:#4ade80;--c3:#fb923c;--c4:#f472b6;--c5:#94a3b8}
-html[data-tema="papel"] .simpacote,html[data-tema="papel"] .simtokens,html[data-tema="papel"] .simproximo{--c0:#0369a1;--c1:#6d28d9;--c2:#0E6B55;--c3:#c2410c;--c4:#be185d;--c5:#475569}
+.simpacote,.simtokens,.simproximo{--c0:#697B93;--c1:#a78bfa;--c2:#4ade80;--c3:#fb923c;--c4:#f472b6;--c5:#94a3b8}
+html[data-tema="papel"] .simpacote,html[data-tema="papel"] .simtokens,html[data-tema="papel"] .simproximo{--c0:#697B93;--c1:#6d28d9;--c2:#0E6B55;--c3:#c2410c;--c4:#be185d;--c5:#475569}
 .c0{--c:var(--c0)}.c1{--c:var(--c1)}.c2{--c:var(--c2)}.c3{--c:var(--c3)}.c4{--c:var(--c4)}.c5{--c:var(--c5)}
 .simpacote .sim-acoes,.simproximo .sim-acoes{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0 10px}
 .simpacote .sim-log,.simproximo .sim-log{border:1px solid var(--line);border-radius:10px;background:var(--bg2);padding:10px 14px;font:13.5px/1.5 var(--mono);color:var(--amb-t)}
