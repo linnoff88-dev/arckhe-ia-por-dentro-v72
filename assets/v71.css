@@ -20,7 +20,7 @@ code{font-family:var(--mono);font-size:.88em;background:var(--sf2);border:1px so
 .skip:focus{top:10px}
 .ico{width:20px;height:20px;flex:none;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 
-/* barra do topo — padrêo dos cursos ARCKHÉ (v2): curso | ARCKHÉ AI - PRO · aulas · Aa */
+/* barra do topo — padrêo dos cursos ARCKHÉ (v2): curso | ARCKHÉ AI · aulas · Aa */
 .topo{position:sticky;top:0;z-index:60;height:var(--top);display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 24px;background:var(--topo-bg);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .topo .esq{display:flex;align-items:center;gap:10px;min-width:0}
 .marca{display:inline-flex;align-items:center;gap:9px;color:var(--amb-t);text-decoration:none;font:700 17px/1 var(--sora);white-space:nowrap}
